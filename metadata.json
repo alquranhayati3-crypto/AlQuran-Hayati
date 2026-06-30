@@ -1,0 +1,8 @@
+{
+  "name": "Remix: CanteenAI",
+  "description": "Intelligent Operations System with POS, Inventory, Kitchen View, and Staff Management",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
